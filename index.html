@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>die-massage – Moderne Massagepraxis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sand: #f5efe7;
+      --white: #ffffff;
+      --dark: #1a1a1a;
+      --soft-gray: #e7e7e7;
+      --accent: #d8c4a8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", sans-serif; background: var(--white); color: var(--dark); line-height: 1.6; }
+    header { padding: 3rem 1.5rem 2rem; text-align: center; max-width: 1000px; margin: auto; }
+    header h1 { font-size: 2.8rem; font-weight: 600; letter-spacing: -0.5px; margin-bottom: 0.8rem; }
+    header p { max-width: 620px; margin: auto; color: #444; }
+    .hero-img { margin-top: 2rem; width: 100%; height: 360px; object-fit: cover; border-radius: 22px; background: var(--soft-gray); display: flex; align-items: center; justify-content: center; color: #777; font-size: 1.5rem; }
+    .section { max-width: 1100px; margin: auto; padding: 3rem 1.5rem; }
+    .section h2 { font-size: 2.2rem; margin-bottom: 1rem; font-weight: 600; }
+    .section p { max-width: 720px; color: #555; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2.6rem; }
+    .card { background: var(--sand); padding: 2rem; border-radius: 18px; transition: 0.2s; }
+    .card:hover { background: #efe7dc; }
+    .card h3 { margin-top: 1rem; font-size: 1.3rem; font-weight: 500; }
+    .ph { width: 100%; height: 200px; border-radius: 14px; background: var(--soft-gray); display: flex; align-items: center; justify-content: center; color: #666; font-size: 1.1rem; }
+    .cta-btn { display: inline-block; background: var(--dark); color: #fff; padding: 1rem 2rem; border-radius: 30px; font-size: 1rem; margin-top: 3rem; text-decoration: none; transition: 0.2s; }
+    .cta-btn:hover { background: #000; }
+    footer { margin-top: 4rem; padding: 2rem; text-align: center; font-size: 0.9rem; color: #777; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>die-massage</h1>
+    <p>Moderne Massagepraxis – klar, ruhig, hochwertig. Ein Design inspiriert von NeoSoul.</p>
+    <div class="hero-img">Hero Bild – später ersetzen</div>
+  </header>
+  <section class="section">
+    <h2>Unsere Leistungen</h2>
+    <p>Struktur & Aufbau sind an NeoSoul angelehnt – inhaltlich für deine Praxis angepasst.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Deep-Tissue Massage</h3>
+        <p>Intensive Techniken für tiefsitzende Verspannungen.</p>
+      </div>
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Relax & Balance</h3>
+        <p>Sanfte Massage zur Stressregulation.</p>
+      </div>
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Sport & Recovery</h3>
+        <p>Regeneration für aktive Menschen.</p>
+      </div>
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Ganzkörper Massage</h3>
+        <p>Harmonische Session für den gesamten Körper.</p>
+      </div>
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Kopf-, Nacken- & Kieferfokus</h3>
+        <p>Gezielte Arbeit an Problemzonen.</p>
+      </div>
+      <div class="card">
+        <div class="ph">Bild</div>
+        <h3>Individual Session</h3>
+        <p>Maßgeschneiderte Behandlung für deine Bedürfnisse.</p>
+      </div>
+    </div>
+    <a class="cta-btn" href="#">Jetzt Termin buchen</a>
+  </section>
+  <footer>
+    © die-massage – inspiriert von NeoSoul
+  </footer>
+</body>
+</html>
